@@ -1,0 +1,145 @@
+
+.editions-page {
+  padding: 0 7%;
+  color: #171717;
+}
+
+.editions-intro {
+  text-align: center;
+  padding: 100px 20px 90px;
+}
+
+.editions-intro > p {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #888;
+}
+
+.editions-intro h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 7vw, 76px);
+  font-weight: 400;
+  margin: 22px 0;
+}
+
+.editions-intro > span {
+  font-size: 13px;
+  color: #777;
+}
+
+.editions-collection {
+  padding-bottom: 100px;
+}
+
+.collection-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #ddd;
+}
+
+.collection-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.collection-heading span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #888;
+}
+
+.editions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.edition-cover {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: #eee;
+}
+
+.edition-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s;
+}
+
+.edition-card:hover .edition-cover img {
+  transform: scale(1.04);
+}
+
+.cover-logo {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: white;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(17px, 2vw, 28px);
+  letter-spacing: 2px;
+  text-shadow: 0 2px 8px #0008;
+}
+
+.cover-number {
+  position: absolute;
+  bottom: 18px;
+  left: 18px;
+  color: white;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.edition-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.edition-info p {
+  color: #999;
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.edition-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-weight: 400;
+  margin-bottom: 6px;
+}
+
+.edition-info span {
+  font-size: 11px;
+  color: #888;
+}
+
+.edition-info a {
+  font-size: 22px;
+  color: #171717;
+}
+
+@media (max-width: 768px) {
+  .editions-page {
+    padding: 0 5%;
+  }
+
+  .editions-intro {
+    padding: 75px 10px;
+  }
+
+  .editions-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+}

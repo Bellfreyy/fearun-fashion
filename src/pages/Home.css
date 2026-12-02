@@ -1,0 +1,177 @@
+
+.home {
+  color: #171717;
+}
+
+.featured-edition {
+  min-height: 620px;
+  margin: 30px 7%;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.72),
+      rgba(0, 0, 0, 0.05)
+    ),
+    url("https://i.imgur.com/DE2lz7J.png")
+    center 35% / cover;
+  display: flex;
+  align-items: center;
+  padding: 8%;
+  color: white;
+}
+
+.featured-content {
+  max-width: 650px;
+}
+
+.edition-label,
+.stories-heading p,
+.story-card > p,
+.home-manifesto > p {
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.featured-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(60px, 8vw, 100px);
+  font-weight: 400;
+  line-height: 0.95;
+  margin: 30px 0;
+}
+
+.featured-description {
+  font-size: 14px;
+  line-height: 1.8;
+  max-width: 400px;
+}
+
+.featured-button {
+  display: inline-block;
+  margin-top: 35px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid white;
+  color: white;
+  text-decoration: none;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.latest-stories {
+  padding: 90px 7%;
+}
+
+.stories-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 40px;
+}
+
+.stories-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  font-weight: 400;
+  margin-top: 12px;
+}
+
+.stories-heading a {
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.stories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.story-image {
+  height: 420px;
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 20px;
+  transition: transform 0.5s;
+}
+
+.story-card:hover .story-image {
+  transform: scale(1.02);
+}
+
+.story-card {
+  overflow: hidden;
+}
+
+.story-one {
+  background-image: url("https://i.imgur.com/DE2lz7J.png");
+  aspect-ratio: 2 / 3;
+  height: auto;
+}
+
+.story-two {
+  background-image: url("https://i.imgur.com/HC2VTRl.png");
+  aspect-ratio: 2 / 3;
+  height: auto;
+}
+
+.story-three {
+  background-image: url("https://i.imgur.com/rS7MUhH.png");
+  aspect-ratio: 2 / 3;
+  height: auto;
+}
+
+.story-card > p {
+  color: #888;
+  font-size: 9px;
+}
+
+.story-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  font-weight: 400;
+  margin-top: 10px;
+}
+
+.home-manifesto {
+  background: #171717;
+  color: white;
+  padding: 100px 15%;
+  text-align: center;
+}
+
+.home-manifesto > p {
+  color: #aaa;
+  margin-bottom: 30px;
+}
+
+.home-manifesto h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+@media (max-width: 768px) {
+  .featured-edition {
+    min-height: 500px;
+    margin: 15px 4%;
+    padding: 7%;
+  }
+
+  .stories-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .story-image {
+    height: 450px;
+  }
+
+  .stories-heading h2 {
+    font-size: 32px;
+  }
+
+  .home-manifesto {
+    padding: 75px 8%;
+  }
+}

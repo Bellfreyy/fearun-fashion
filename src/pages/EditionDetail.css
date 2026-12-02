@@ -1,0 +1,495 @@
+
+.edition-detail {
+  color: #171717;
+}
+
+/* CAPA DA EDIÇÃO */
+
+.edition-hero {
+  min-height: 750px;
+  padding: 80px 10%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 80px;
+  background: #f7f5f3;
+}
+
+.edition-hero-image {
+  display: flex;
+  justify-content: center;
+}
+
+.edition-hero-image img {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  display: block;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+}
+
+.edition-hero-content {
+  max-width: 500px;
+}
+
+.edition-hero-content > p:first-child {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #888;
+}
+
+.edition-hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(48px, 6vw, 76px);
+  font-weight: 400;
+  line-height: 1.05;
+  margin: 30px 0;
+}
+
+.edition-hero-content > span {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #888;
+}
+
+.edition-description {
+  margin-top: 35px;
+  max-width: 380px;
+  font-size: 14px;
+  line-height: 2;
+  color: #666;
+}
+
+/* MATÉRIA EDITORIAL */
+
+.fashion-article {
+  background: #fff;
+  padding: 110px 10%;
+}
+
+
+.article-header {
+  text-align: center;
+  max-width: 1100px;
+  margin: 0 auto 75px;
+  padding: 55px 0 35px;
+  border-bottom: 1px solid #e5e0dc;
+}
+
+.article-header > p {
+  font-size: 10px;
+  letter-spacing: 5px;
+  color: #999;
+  margin-bottom: 35px;
+}
+
+.article-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(85px, 12vw, 155px);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -5px;
+  margin: 0 0 30px;
+  color: #171717;
+}
+
+.article-header h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(20px, 3vw, 30px);
+  font-weight: 400;
+  color: #777;
+  margin-bottom: 35px;
+}
+
+.article-header > span {
+  font-size: 9px;
+  letter-spacing: 5px;
+  color: #999;
+}
+
+
+.article-header > p {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #999;
+}
+
+.article-header h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(65px, 9vw, 115px);
+  font-weight: 400;
+  line-height: 1;
+  margin: 30px 0 20px;
+}
+
+.article-header h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(20px, 3vw, 30px);
+  font-weight: 400;
+  color: #666;
+  margin-bottom: 35px;
+}
+
+.article-header > span {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #999;
+}
+
+.article-lead {
+  max-width: 850px;
+  margin: 0 auto 70px;
+  text-align: center;
+}
+
+.article-lead p {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(22px, 3vw, 30px);
+  line-height: 1.8;
+  color: #444;
+}
+
+.article-image {
+  max-width: 950px;
+  margin: 0 auto 90px;
+}
+
+.article-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.article-image span {
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #999;
+}
+
+/* TEXTO DA MATÉRIA */
+
+.article-body {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.article-body p {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  line-height: 2;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.article-body strong {
+  color: #171717;
+  font-weight: 600;
+}
+
+.article-opening {
+  font-size: 24px !important;
+  color: #333 !important;
+}
+
+.article-body blockquote {
+  max-width: 750px;
+  margin: 75px auto;
+  padding: 30px 45px;
+  border-top: 1px solid #c8b7b0;
+  border-bottom: 1px solid #c8b7b0;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(25px, 4vw, 38px);
+  font-style: italic;
+  line-height: 1.5;
+  color: #8b3434;
+}
+
+
+.article-body h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 400;
+  margin: 100px 0 35px;
+  padding-top: 35px;
+  color: #171717;
+  text-align: center;
+  position: relative;
+}
+
+.article-body h3::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 65px;
+  height: 1px;
+  background: #b99b91;
+}
+
+
+/* GALERIA */
+
+.article-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px;
+  max-width: 950px;
+  margin: 90px auto;
+}
+
+.article-gallery figure {
+  margin: 0;
+}
+
+.article-gallery img {
+  width: 100%;
+  height: 560px;
+  object-fit: cover;
+  display: block;
+}
+
+/* RODAPÉ DA MATÉRIA */
+
+.article-footer {
+  text-align: center;
+  border-top: 1px solid #ddd;
+  padding-top: 35px;
+  margin-top: 90px;
+}
+
+.article-footer span {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  letter-spacing: 4px;
+}
+
+.article-footer p {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #999;
+  margin-top: 12px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+  .edition-hero {
+    grid-template-columns: 1fr;
+    padding: 60px 7%;
+    gap: 45px;
+  }
+
+  .edition-hero-image img {
+    max-width: 380px;
+  }
+
+  .edition-hero-content {
+    text-align: center;
+    margin: auto;
+  }
+
+  .edition-description {
+    margin: 30px auto 0;
+  }
+
+  .fashion-article {
+    padding: 75px 7%;
+  }
+
+  .article-header {
+    margin-bottom: 45px;
+  }
+
+  .article-lead {
+    margin-bottom: 50px;
+  }
+
+  .article-image {
+    margin-bottom: 55px;
+  }
+
+  .article-body p {
+    font-size: 17px;
+    line-height: 1.9;
+  }
+
+  .article-opening {
+    font-size: 20px !important;
+  }
+
+  .article-body blockquote {
+    margin: 55px auto;
+    padding: 25px 15px;
+  }
+
+  .article-body h3 {
+    margin: 60px 0 25px;
+  }
+
+  .article-gallery {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin: 55px auto;
+  }
+
+  .article-gallery img:last-child {
+    margin-top: 0;
+  }
+
+  .article-ending {
+    font-size: 20px !important;
+  }
+
+  .article-footer {
+    margin-top: 60px;
+  }
+  .article-header h2 {
+  letter-spacing: -2px;
+  font-size: 76px;
+    }
+
+  .article-header {
+  padding-top: 35px;
+    }
+
+  
+.article-lead {
+  max-width: 900px;
+  margin: 0 auto 85px;
+  text-align: center;
+  padding: 0 30px;
+}
+
+.article-lead p {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(24px, 3.2vw, 34px);
+  line-height: 1.7;
+  font-style: italic;
+  color: #444;
+}
+
+}
+.fashion-article .article-footer {
+  background: #fff;
+  color: #171717;
+  width: 100%;
+  min-height: 0;
+  height: auto;
+  padding: 35px 0;
+  margin-top: 90px;
+}
+
+/* EDITORIAIS DOS MODELOS */
+
+.model-editorials {
+  background: #f7f6f3;
+  padding: 110px 10%;
+}
+
+.editorials-heading {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.editorials-heading p {
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.editorials-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 52px;
+  font-weight: 400;
+  margin-bottom: 15px;
+}
+
+.editorials-heading span {
+  font-size: 14px;
+  color: #777;
+}
+
+.models-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 45px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.model-card img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+  display: block;
+}
+
+.model-info {
+  padding: 25px 0;
+}
+
+.model-info p {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #888;
+  margin-bottom: 12px;
+}
+
+.model-info h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 38px;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.model-info span {
+  font-size: 14px;
+  color: #777;
+}
+
+/* AJUSTE DE POSICIONAMENTO DOS EDITORIAIS */
+
+.editorials-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  margin-bottom: 65px;
+}
+
+.editorials-heading p,
+.editorials-heading h2,
+.editorials-heading span {
+  margin: 0;
+}
+
+.models-grid {
+  align-items: start;
+}
+
+.model-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 12px 20px;
+  padding: 25px 0;
+}
+
+.model-info p {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.model-info h3 {
+  margin: 0;
+}
+
+.model-info span {
+  line-height: 1.6;
+}

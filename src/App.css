@@ -1,0 +1,292 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fff;
+  color: #171717;
+  font-family: 'DM Sans', sans-serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.header {
+  height: 90px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  font-weight: 400;
+}
+
+.header nav {
+  display: flex;
+  gap: 38px;
+}
+
+.header nav a,
+.language {
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 600;
+}
+
+.language {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.hero {
+  padding: 30px 7%;
+}
+
+.hero-image {
+  height: 620px;
+  position: relative;
+  overflow: hidden;
+  background: #333;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.65),
+    rgba(0, 0, 0, 0.05)
+  );
+}
+
+.hero-content {
+  position: absolute;
+  left: 8%;
+  bottom: 14%;
+  color: white;
+  max-width: 620px;
+}
+
+.hero-content p {
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+}
+
+.hero-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 6vw, 76px);
+  font-weight: 400;
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+
+.hero-content span {
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.hero-content a {
+  display: table;
+  margin-top: 35px;
+  padding-bottom: 9px;
+  border-bottom: 1px solid white;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.editorials {
+  padding: 80px 7%;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  margin-bottom: 45px;
+}
+
+.section-heading p,
+.editorial-card > p {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #888;
+  margin-bottom: 12px;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  font-weight: 400;
+}
+
+.section-heading > span {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.card-image {
+  height: 440px;
+  position: relative;
+  overflow: hidden;
+  background: #eee;
+  margin-bottom: 20px;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.editorial-card:hover img {
+  transform: scale(1.05);
+}
+
+.card-number {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  color: white;
+  font-size: 12px;
+}
+
+.editorial-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.editorial-card > a {
+  font-size: 9px;
+  letter-spacing: 2px;
+  border-bottom: 1px solid #222;
+  padding-bottom: 5px;
+}
+
+footer {
+  background: #171717;
+  color: white;
+  text-align: center;
+  padding: 75px 20px;
+}
+
+footer h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px;
+  letter-spacing: 4px;
+}
+
+footer p {
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin: 20px 0 45px;
+}
+
+footer span {
+  font-size: 9px;
+  color: #999;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 768px) {
+  .header {
+    height: auto;
+    min-height: 85px;
+    padding: 20px 5%;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .header nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+
+  .hero {
+    padding: 15px 4%;
+  }
+
+  .hero-image {
+    height: 500px;
+  }
+
+  .hero-content {
+    left: 7%;
+    right: 7%;
+  }
+
+  .editorials {
+    padding: 55px 5%;
+  }
+
+  .section-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .editorial-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .card-image {
+    height: 450px;
+  }
+}
+
+/* Espaço reservado para a navbar fixa */
+main {
+  padding-top: 90px;
+}
+
+@media (max-width: 768px) {
+  main {
+    padding-top: 130px;
+  }
+}
+
