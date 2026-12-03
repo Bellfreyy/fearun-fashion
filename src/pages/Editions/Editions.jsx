@@ -1,24 +1,7 @@
 
 import { Link } from "react-router-dom";
+import { editions } from "./EditionsData";
 import "./Editions.css";
-
-const covers = [
-  {
-    image: "https://i.imgur.com/DE2lz7J.png",
-  },
-  {
-    image: "https://i.imgur.com/HC2VTRl.png",
-  },
-  {
-    image: "https://i.imgur.com/rS7MUhH.png",
-  },
-];
-
-const editions = [
-  { number: "01", title: "Filhos do Vermelho", year: "2026" },
-  { number: "02", title: "Entre Sabedoria e Clareza", year: "2026" },
-  { number: "03", title: "Mil Faces de Estilo", year: "2026" },
-];
 
 function Editions() {
   return (
@@ -34,23 +17,21 @@ function Editions() {
 
         <div className="collection-heading">
           <h2>ÚLTIMAS EDIÇÕES</h2>
-          <span>2026 — 2026</span>
+          <span>
+            {editions[editions.length - 1]?.year} — {editions[0]?.year}
+          </span>
         </div>
 
         <div className="editions-grid">
-          {editions.map((item, index) => (
-            <article className="edition-card" key={item.number}>
+          {editions.map((item) => (
+            <article className="edition-card" key={item.id}>
 
               <Link
-                to={
-                  item.number === "01"
-                    ? "/editions/filhos-do-vermelho"
-                    : "/editions"
-                }
+                to={`/editions/${item.slug}`}
                 className="edition-cover"
               >
                 <img
-                  src={covers[index].image}
+                  src={item.cover}
                   alt={item.title}
                 />
 
@@ -59,24 +40,18 @@ function Editions() {
                 </span>
 
                 <span className="cover-number">
-                  Nº {item.number}
+                  Nº {item.id}
                 </span>
               </Link>
 
               <div className="edition-info">
                 <div>
-                  <p>EDIÇÃO {item.number}</p>
+                  <p>EDIÇÃO {item.id}</p>
                   <h3>{item.title}</h3>
                   <span>{item.year}</span>
                 </div>
 
-                <Link
-                  to={
-                    item.number === "01"
-                      ? "/editions/filhos-do-vermelho"
-                      : "/editions"
-                  }
-                >
+                <Link to={`/editions/${item.slug}`}>
                   ↗
                 </Link>
               </div>

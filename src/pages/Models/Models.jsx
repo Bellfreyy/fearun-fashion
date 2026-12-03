@@ -1,29 +1,7 @@
 
+import { Link } from "react-router-dom";
+import { models } from "./ModelsData";
 import "./Models.css";
-
-const modelImages = [
-  "https://i.imgur.com/zc6MpVO.jpeg",
-  "https://i.imgur.com/Ukj0RZB.jpeg",
-  "",
-];
-
-const models = [
-  {
-    name: "Luthien",
-    category: "MODELO DE MODA",
-    description: "Elegância, beleza e expressão artística.",
-  },
-  {
-    name: "Bellmoon",
-    category: "MODELO EDITORIAL",
-    description: "Mistério, força e individualidade.",
-  },
-  {
-    name: "EM BREVE",
-    category: "NOVO ROSTO",
-    description: "Uma nova história está prestes a começar.",
-  },
-];
 
 function Models() {
   return (
@@ -46,17 +24,20 @@ function Models() {
 
         <div className="models-grid">
 
-          {models.map((model, index) => (
-            <article className="model-card" key={model.name}>
+          {models.map((model) => (
+            <article className="model-card" key={model.id}>
+              <Link to={`/models/${model.slug}`} className="model-card-link">
 
               <div className="model-photo">
-                <img
-                  src={modelImages[index]}
-                  alt={model.name}
-                />
+                {model.image && (
+                  <img
+                    src={model.image}
+                    alt={model.name}
+                  />
+                )}
 
                 <span className="model-number">
-                  0{index + 1}
+                  {model.id}
                 </span>
               </div>
 
@@ -69,6 +50,7 @@ function Models() {
 
                 <span className="model-arrow">↗</span>
               </div>
+              </Link>
 
             </article>
           ))}

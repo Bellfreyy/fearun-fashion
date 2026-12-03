@@ -1,0 +1,370 @@
+
+/* GALERIA EDITORIAL */
+
+.model-carousel-section {
+  padding: 100px 3%;
+  overflow: hidden;
+  background: #f8f8f8;
+}
+
+.model-carousel-heading {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.model-carousel-heading p {
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+.model-carousel-heading h2 {
+  font-family: serif;
+  font-size: 42px;
+  font-weight: 400;
+}
+
+.model-carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.model-carousel-window {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.model-carousel-track {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: max-content;
+  padding-left: calc(50% - 200px);
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.carousel-image {
+  flex: 0 0 520px;
+  height: 700px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin: 0 -60px;
+  opacity: 0.65;
+  transform: scale(0.78);
+  z-index: 1;
+  transition:
+    transform 0.7s ease,
+    opacity 0.7s ease;
+}
+
+.carousel-image.active {
+  opacity: 1;
+  transform: scale(1);
+  z-index: 3;
+}
+
+.carousel-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.carousel-image.active:hover {
+  transform: scale(1.10);
+  z-index: 5;
+}
+
+.model-carousel button {
+  flex-shrink: 0;
+  border: none;
+  background: transparent;
+  font-size: 32px;
+  cursor: pointer;
+  color: #171717;
+  z-index: 6;
+  transition: opacity 0.3s ease;
+}
+
+.model-carousel button:hover {
+  opacity: 0.5;
+}
+
+.model-carousel-counter {
+  text-align: center;
+  margin-top: 35px;
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+  .model-carousel-section {
+    padding: 70px 3%;
+  }
+
+  .model-carousel {
+    gap: 5px;
+  }
+
+  .carousel-image {
+    flex-basis: 520px;
+    height: 500px;
+  }
+
+  .model-carousel button {
+    font-size: 24px;
+  }
+
+  .model-carousel-heading h2 {
+    font-size: 32px;
+  }
+}
+
+/* APRESENTAÇÃO DO MODELO */
+
+.model-detail {
+  padding-top: 100px;
+}
+
+.model-detail-hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 80px;
+  min-height: 750px;
+  padding: 60px 8%;
+}
+
+.model-detail-image {
+  width: 100%;
+  height: 650px;
+  overflow: hidden;
+  background: #f0f0f0;
+}
+
+.model-detail-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.model-detail-content {
+  max-width: 500px;
+}
+
+.model-detail-content p {
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.model-detail-content h1 {
+  font-family: serif;
+  font-size: clamp(48px, 6vw, 90px);
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.model-detail-content span {
+  font-size: 15px;
+  color: #777;
+  line-height: 1.8;
+}
+
+/* APRESENTAÇÃO RESPONSIVA */
+
+@media (max-width: 768px) {
+  .model-detail-hero {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding: 30px 6%;
+  }
+
+  .model-detail-image {
+    height: 500px;
+  }
+
+  .model-detail-content h1 {
+    font-size: 55px;
+  }
+}
+
+/* MATÉRIA EDITORIAL */
+
+.model-article {
+  background: #fff;
+  padding: 120px 10%;
+  color: #171717;
+}
+
+/* CABEÇALHO DA MATÉRIA */
+
+.model-article-header {
+  max-width: 1000px;
+  margin: 0 auto 110px;
+  text-align: center;
+}
+
+.model-article-header > p {
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-bottom: 35px;
+}
+
+.model-article-header h2 {
+  font-family: serif;
+  font-size: clamp(42px, 5.5vw, 76px);
+  font-weight: 400;
+  line-height: 1.08;
+  margin-bottom: 35px;
+}
+
+.model-article-header > span {
+  display: block;
+  max-width: 700px;
+  margin: 0 auto;
+  font-family: serif;
+  font-size: 19px;
+  line-height: 1.7;
+  color: #777;
+}
+
+/* CORPO DA MATÉRIA */
+
+.model-article-body {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.model-article-section {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  column-gap: 35px;
+  margin-bottom: 100px;
+}
+
+.article-section-number {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #999;
+  padding-top: 12px;
+}
+
+.model-article-section h3 {
+  grid-column: 2;
+  font-family: serif;
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 30px;
+}
+
+.model-article-section p {
+  grid-column: 2;
+  max-width: 750px;
+  font-size: 15px;
+  line-height: 2;
+  color: #555;
+  margin-bottom: 22px;
+}
+
+/* CITAÇÃO EM DESTAQUE */
+
+.model-article-quote {
+  grid-column: 2;
+  max-width: 700px;
+  margin: 45px 0 0;
+  padding: 35px 0 35px 35px;
+  border-left: 1px solid #b69b82;
+  font-family: serif;
+  font-size: 27px;
+  line-height: 1.5;
+  font-style: italic;
+  color: #292929;
+}
+
+/* ENCERRAMENTO */
+
+.model-article-ending {
+  max-width: 800px;
+  margin: 120px auto 0;
+  text-align: center;
+}
+
+.model-article-ending blockquote {
+  font-family: serif;
+  font-size: clamp(30px, 4vw, 48px);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.4;
+  margin-bottom: 45px;
+}
+
+.model-article-ending p {
+  font-size: 15px;
+  line-height: 2;
+  color: #777;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+  .model-article {
+    padding: 80px 7%;
+  }
+
+  .model-article-header {
+    margin-bottom: 75px;
+  }
+
+  .model-article-header h2 {
+    font-size: 42px;
+  }
+
+  .model-article-header > span {
+    font-size: 17px;
+  }
+
+  .model-article-section {
+    grid-template-columns: 1fr;
+    margin-bottom: 75px;
+  }
+
+  .article-section-number {
+    grid-column: 1;
+    grid-row: auto;
+    margin-bottom: 15px;
+  }
+
+  .model-article-section h3,
+  .model-article-section p,
+  .model-article-quote {
+    grid-column: 1;
+  }
+
+  .model-article-section h3 {
+    font-size: 30px;
+  }
+
+  .model-article-quote {
+    font-size: 23px;
+    padding-left: 20px;
+  }
+
+  .model-article-ending {
+    margin-top: 80px;
+  }
+}
