@@ -1,16 +1,42 @@
-# React + Vite
+# ✦ Fearun Fashion
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+> **Where fantasy becomes fashion.**
 
-Currently, two official plugins are available:
+Fearun Fashion é uma revista digital de moda e editorial visual ambientada no universo de fantasia de Fearun.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Inspirado no universo das grandes publicações de moda, o projeto transforma personagens, histórias e cenários fantásticos em produções editoriais, explorando fotografia, estética, figurino e direção de arte.
 
-## React Compiler
+Mais do que uma revista, Fearun Fashion é uma forma de contar histórias através da moda.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✧ Sobre o projeto
 
-## Expanding the Oxlint configuration
+O site foi desenvolvido para apresentar edições editoriais que exploram diferentes personagens e narrativas do universo de Fearun.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Cada publicação possui identidade visual e conceito próprios, reunindo capas, ensaios fotográficos e composições artísticas em uma experiência digital imersiva.
+
+A primeira edição, **Filhos do Vermelho**, inaugura essa proposta, apresentando personagens e elementos visuais que representam a atmosfera e a identidade desse universo.
+
+## ✧ Funcionalidades
+
+- Revista digital com múltiplas edições.
+- Capas e editoriais exclusivos.
+- Páginas individuais para cada edição.
+- Galeria de imagens e produções artísticas.
+- Navegação dinâmica entre páginas.
+- Interface responsiva.
+
+## ✧ Tecnologias utilizadas
+
+- **React** — construção da interface.
+- **JavaScript** — lógica e interatividade.
+- **CSS3** — estilização, animações e responsividade.
+- **React Router DOM** — gerenciamento de rotas.
+- **Vite** — ambiente de desenvolvimento.
+
+---
+
+<p align="center">
+  **FEARUN FASHION**
+  <br/>
+  <i>Where fantasy becomes fashion.</i>
+</p>
